@@ -140,7 +140,7 @@ Run Locally
 
 Python 3.13 is recommended for the tested environment.
 
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/adarshjha1407/earthquake-risk-analytics.git
 cd earthquake-risk-analytics
 
 python -m venv .venv
