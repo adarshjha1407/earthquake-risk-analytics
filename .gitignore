@@ -48,9 +48,6 @@ id_rsa*
 id_ed25519*
 .aws/
 .ssh/
-.codex/
-.agents/
-.openai/
 
 # Temporary files, logs and recovery copies
 *.log
